@@ -1,73 +1,95 @@
-# Welcome to your Lovable project
+# # 🚗 Campus Carpool App: Revolutionizing Student Commutes  
 
-## Project info
+### Transforming how students travel to campus through intelligent ride-sharing technology designed for the academic community.  
 
-**URL**: https://lovable.dev/projects/9a19b4fa-cefa-4e11-b6c1-2ab1281d9546
+---
 
-## How can I edit this code?
+## 🌍 Overview  
 
-There are several ways of editing your application.
+The **Campus Carpool App** connects students for shared rides, reducing commuting costs, easing parking challenges, and promoting sustainable campus transportation.  
+Built with AI-powered ride matching and a seamless user experience, it’s an eco-friendly mobility solution designed for universities and colleges.  
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/9a19b4fa-cefa-4e11-b6c1-2ab1281d9546) and start prompting.
+## 👥 Team EcoRiders  
 
-Changes made via Lovable will be committed automatically to this repo.
+| Name | Role | Description |
+|------|------|--------------|
+| **Aditya Kumar Jha (NNM24CS018)** | Full-Stack Developer & AI Enthusiast | Specializes in ML algorithms and backend architecture for intelligent ride matching. |
+| **Tarulata Priya (NNM25BT901)** | UI/UX Designer & Sustainability Advocate | Focused on user-centered design and environmental awareness. |
 
-**Use your preferred IDE**
+---
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## 🎯 Problem Statement  
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+- **💸 Financial Burden:** Students spend over ₹5,000 monthly on petrol and parking fees.  
+- **🚗 Parking Crisis:** Campuses face 40% shortage of parking spaces.  
+- **🌫️ Environmental Impact:** 60% excess emissions from single-occupancy vehicles.  
 
-Follow these steps:
+---
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## 💡 Our Vision  
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+To create a **seamless, eco-friendly campus community** where every journey is shared, optimized, and sustainable.  
 
-# Step 3: Install the necessary dependencies.
-npm i
+---
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+## ⚙️ Key Features  
 
-**Edit a file directly in GitHub**
+### 🧠 AI-Powered Matching  
+Machine learning matches students using 15+ factors such as route similarity, schedule alignment, and ratings.  
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+### 🗺️ Dynamic Route Optimization  
+Real-time traffic data for best routes and pickup points.  
 
-**Use GitHub Codespaces**
+### 🌱 Carbon Impact Dashboard  
+Tracks emission savings, eco-points, and community contribution.  
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+### 🔒 Safety-First Design  
+Verified student profiles, emergency contacts, and live tracking for secure rides.  
 
-## What technologies are used for this project?
+---
 
-This project is built with:
+## 🧩 How It Works  
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+1. **Register:** Sign up using your college email (Google OAuth).  
+2. **Set Preferences:** Input schedule, route, and ride choices.  
+3. **Find Matches:** AI suggests best carpool partners.  
+4. **Connect:** Chat, plan pickup points, and schedule rides.  
+5. **Track Impact:** View savings and carbon footprint reduction.  
 
-## How can I deploy this project?
+---
 
-Simply open [Lovable](https://lovable.dev/projects/9a19b4fa-cefa-4e11-b6c1-2ab1281d9546) and click on Share -> Publish.
+## 🏗️ Tech Stack  
 
-## Can I connect a custom domain to my Lovable project?
+| Layer | Technology | Purpose |
+|-------|-------------|----------|
+| **Frontend** | React.js | Responsive, intuitive UI for all devices |
+| **Backend** | Node.js (Express) | Scalable API and ride-matching logic |
+| **Database** | MongoDB | Stores profiles, rides, and real-time data |
+| **Maps & APIs** | Leaflet, INRIX Traffic API, Google OAuth | Mapping, traffic data, authentication |
 
-Yes, you can!
+---
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+## 🧰 Installation & Setup  
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+To run locally:
+
+```bash
+# Clone the repository
+git clone https://github.com/yourusername/campus-carpool-app.git
+
+# Navigate into the folder
+cd campus-carpool-app
+
+# Install dependencies
+npm install
+
+# Create a .env file and add:
+# MONGODB_URI=your_mongodb_url
+# GOOGLE_CLIENT_ID=your_google_oauth_client_id
+# GOOGLE_CLIENT_SECRET=your_google_oauth_secret
+# TRAFFIC_API_KEY=your_inrix_or_maps_api_key
+
+# Run the app
+npm start
